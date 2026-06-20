@@ -1,0 +1,4 @@
+- [Bukuini new fields & features](bukuini-features.md) — users table now has phone/address/instagram/tiktok/facebook/twitter/youtube/isOnboarded/isAdmin; messages has imageUrl; settings table added.
+- [Bukuini admin access](bukuini-admin.md) — first admin must be set manually in DB (`UPDATE users SET is_admin=true WHERE id=...`); admin dashboard at /admin.
+- [Bukuini onboarding flow](bukuini-onboarding.md) — new users get isOnboarded=false; OnboardingGuard in App.tsx redirects them to /onboarding before any protected route.
+- [Bukuini groups avatarUrl](bukuini-groups-avatar.md) — groups table has avatarUrl column (DB push done); admin uploads photo via PATCH /admin/groups/:groupId; feed GroupsWidget shows avatarUrl; admin.tsx group list hover-to-change photo UI.
